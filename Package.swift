@@ -30,7 +30,7 @@ let package = Package(
                 .product(name: "CrashReporter", package: "plcrashreporter"),
                 .target(name: "InarixSDK"),
             ]),
-        .binaryTarget(name: "InarixSDK", url: "https://storage.googleapis.com/prod-inarix-public/dev/InarixSDK_v1.0.4-beta.xcframework.zip", checksum: "45a276704680d51a6717126a2b30c0ddb937b4b90b33d09493697b9a739d1bd2"),
+        .binaryTarget(name: "InarixSDK", url: "https://storage.googleapis.com/prod-inarix-public/dev/InarixSDK_v1.1.5-beta.xcframework.zip", checksum: "789f77fb8bc689a798ec1efabfdb670fac97098622f0949d7eb922624f3a1c9a"),
         .testTarget(
             name: "inarix-ios-sdkTests",
             dependencies: ["inarix-ios-sdk"]),
